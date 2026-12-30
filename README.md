@@ -211,27 +211,22 @@ The charts and KPI cards respond to the selected filters, making it easier to co
 ##  Project Structure
 
 ```text
+
 nike-sales-performance-dashboard/
 │
 ├── README.md
-│
-├── data/
-│   └── [Original dataset file]
-│
-├── dashboard/
-│   └── [Power BI dashboard file].pbix
-│
-└── screenshots/
-    ├── dashboard.png
-    ├── dashboard-page-2.png
-    ├── dashboard-page-3.png
-    └── dashboard.pdf
+├── Nike.pbix
+├── Nike_Sales_Dashboard.pdf
+├── dashboard.png
+├── dashboard-page2.png
+└── dashboard-page3.png
+
 ```
 
 ##  How to Use
 
 1. Clone or download this GitHub repository.
-2. Open the `dashboard` folder.
+2. Locate and download the Nike.pbix file from the repository.
 3. Open the `.pbix` file using Microsoft Power BI Desktop.
 4. Navigate through the three dashboard pages.
 5. Use the available slicers to filter the data.
