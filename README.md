@@ -215,11 +215,20 @@ The charts and KPI cards respond to the selected filters, making it easier to co
 nike-sales-performance-dashboard/
 │
 ├── README.md
-├── Nike.pbix
-├── Nike_Sales_Dashboard.pdf
-├── dashboard.png
-├── dashboard-page2.png
-└── dashboard-page3.png
+│
+├── data/
+│   ├── README.md
+│   └── Your_Original_Dataset.xlsx
+│
+├── dashboard/
+│   ├── Nike.pbix
+│   └── Nike_Sales_Dashboard.pdf
+│
+└── screenshots/
+    ├── README.md
+    ├── dashboard.png
+    ├── dashboard-page2.png
+    └── dashboard-page3.png
 
 ```
 
