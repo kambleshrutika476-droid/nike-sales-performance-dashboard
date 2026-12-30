@@ -1,85 +1,94 @@
-#  Nike Sales Performance & Business Analytics Dashboard
+# Nike Sales Performance & Business Analytics Dashboard
 
-An interactive sales analytics project built using **Microsoft Power BI** to explore sales performance, profitability, product categories, customer insights, and business operations.
+## Project Overview
 
----
+The **Nike Sales Performance & Business Analytics Dashboard** is an interactive data analytics project developed using Microsoft Power BI. The project focuses on analysing Nike sales data to understand revenue performance, profitability, product trends, regional sales, customer behaviour and operational efficiency.
 
-##  Project Overview
+The dashboard transforms raw sales data into meaningful visual insights, helping users explore business performance through interactive charts, KPI cards, tables and slicers.
 
-Understanding sales performance is important for identifying business opportunities and improving decision-making.
+## Project Objectives
 
-For this project, I developed a three-page Power BI dashboard using Nike sales data. The dashboard brings together important business metrics and visualisations to make sales and operational performance easier to understand.
+- Analyse overall sales and revenue performance.
+- Evaluate business profitability and profit margins.
+- Identify high-performing products and product categories.
+- Compare sales performance across different regions and countries.
+- Understand customer segments and sales channels.
+- Analyse product returns and shipping performance.
+- Present actionable business insights through interactive visualisations.
 
-It allows users to explore different aspects of the business using interactive filters, KPI cards, charts, and tables.
-
-##  Project Objectives
-
-- Analyse overall sales and profit performance.
-- Track important business KPIs.
-- Understand revenue distribution across regions and sales channels.
-- Compare product categories and pricing segments.
-- Analyse customer and operational performance.
-- Examine product returns and shipping efficiency.
-- Present business insights through interactive visualisations.
-
-##  Tools and Technologies
+## Tools and Technologies
 
 | Tool | Purpose |
 |---|---|
 | Microsoft Power BI | Dashboard development and data visualisation |
 | Power Query | Data preparation and transformation |
-| DAX | Creating calculated measures and KPIs |
-| Microsoft Excel | Source dataset |
+| DAX | Calculated measures and KPI creation |
+| Microsoft Excel | Dataset storage and initial data handling |
+| GitHub | Project documentation and version control |
 
-##  Dataset Description
+## Dataset Description
 
-The project uses a Nike sales dataset containing information related to orders, products, revenue, profit, shipping, returns, regions, sales channels, and customer segments.
+The project uses the original Nike sales dataset provided for the analysis.
 
-The dataset was imported into Power BI and used to build the dashboard and calculate the required business metrics.
+- **Dataset format:** Excel (.xlsx)
+- **Dataset file:** [Enter the exact Excel filename]
+- **Data type:** Sales and business transaction data
+- **Key attributes:** Order ID, Order Date, Region, Country, Product, Product Line, Main Category, Sales Channel, Customer Segment, Units Sold, Revenue, Profit, Returns and Shipping Days.
 
-##  Data Preparation
+**Dataset statistics:**
+- Total records: [Enter number of rows]
+- Total columns: [Enter number of columns]
+- Date range: [Enter start date – end date]
 
-The following preparation activities were carried out before developing the dashboard:
+The original dataset is included in the `data` folder.
 
-- Imported the sales dataset into Power BI.
-- Reviewed the available columns and data types.
-- Checked order information and relevant data fields.
-- Prepared the dataset for analysis.
-- Created DAX measures for calculating business KPIs.
-- Used the prepared data to develop interactive charts and visualisations.
+## Data Preparation
 
-##  Key Performance Indicators
+The dataset was imported into Power BI and prepared for analysis.
 
-Seven DAX measures were created to evaluate the sales and operational performance.
+The preparation process included:
 
-### 1. Total Units Sold
+1. Importing the original Excel dataset.
+2. Reviewing column names and data types.
+3. Checking the Order ID field for missing values and duplicate identifiers.
+4. Reviewing numerical and categorical attributes.
+5. Preparing fields for sales, profitability, returns and shipping analysis.
+6. Creating DAX measures for business performance indicators.
 
-```dax
-Total Units Sold =
-SUM('Nike_Sales (2)'[Units_Sold])
-```
+## Key Performance Indicators (KPIs)
 
-Calculates the total number of units sold.
+The following DAX measures were created to evaluate business performance.
 
-### 2. Total Revenue
+### 1. Total Revenue
+
+Calculates the total revenue generated from sales.
 
 ```dax
 Total Revenue =
 SUM('Nike_Sales (2)'[Revenue_USD])
 ```
 
-Calculates the total revenue generated from sales.
+### 2. Total Profit
 
-### 3. Total Profit
+Calculates the total profit generated from sales.
 
 ```dax
 Total Profit =
 SUM('Nike_Sales (2)'[Profit_USD])
 ```
 
-Calculates the total profit generated.
+### 3. Total Units Sold
+
+Calculates the total quantity of units sold.
+
+```dax
+Total Units Sold =
+SUM('Nike_Sales (2)'[Units_Sold])
+```
 
 ### 4. Average Order Value
+
+Calculates the average revenue generated per distinct order.
 
 ```dax
 Average Order Value =
@@ -90,22 +99,9 @@ DIVIDE(
 )
 ```
 
-Calculates the average revenue generated per unique order.
+### 5. Return Rate
 
-### 5. Profit Margin %
-
-```dax
-Profit Margin % =
-DIVIDE(
-    [Total Profit],
-    [Total Revenue],
-    0
-)
-```
-
-Calculates the percentage of revenue represented by profit.
-
-### 6. Return Rate %
+Calculates the percentage of dataset records marked as returned.
 
 ```dax
 Return Rate % =
@@ -119,149 +115,151 @@ DIVIDE(
 )
 ```
 
-Calculates the percentage of records marked as returned.
+### 6. Average Shipping Days
 
-### 7. Average Shipping Days
+Calculates the average shipping duration.
 
 ```dax
 Average Shipping Days =
 AVERAGE('Nike_Sales (2)'[Shipping_Days])
 ```
 
-Calculates the average number of days taken to ship orders.
+### 7. Profit Margin
 
----
+Calculates the percentage of revenue retained as profit.
 
-##  Dashboard Preview
-The Power BI report is organised into three pages, each focusing on a different area of business analysis.
+```dax
+Profit Margin % =
+DIVIDE(
+    [Total Profit],
+    [Total Revenue],
+    0
+)
+```
+
+## Dashboard Preview
+
+The Power BI dashboard is organised into three pages to provide a structured view of business performance.
 
 ### Page 1 – Nike Sales Performance
 
-Provides an overview of sales performance through KPI cards and visualisations.
+This page provides an overview of Nike's overall sales performance through KPI cards and sales visualisations.
 
-Main components:
+**Key components:**
 - Total Revenue
 - Total Profit
+- Profit Margin
 - Total Units Sold
 - Average Order Value
-- Profit Margin
 - Return Rate
 - Average Shipping Days
-- Revenue by Sales Channel
-- Revenue by Region
-- Revenue by Main Category
-- Revenue by Year and Month
-- ![Nike Sales Performance](screenshots/dashboard.png)
+- Sales performance visualisations
+- Interactive slicers
+
+![Nike Sales Performance](screenshots/dashboard.png)
 
 ### Page 2 – Nike Business Insights
 
-Focuses on understanding business performance across regions, products, and sales categories.
+This page focuses on identifying business trends and understanding product and regional performance.
 
-Main components:
+**Key components:**
 - Revenue by Country
 - Revenue by Product Line
-- Region-wise Revenue and Profit Summary
+- Region Summary Table
 - Returns by Main Category
 - Profit by Main Category
-- ![Nike Business Insights](screenshots/dashboard-page2.png)
+
+![Nike Business Insights](screenshots/dashboard-page2.png)
 
 ### Page 3 – Nike Operations & Customer Insights
 
-Provides a closer look at customer-related and operational performance.
+This page focuses on operational performance and customer-related analysis.
+
+**Key components:**
+- Operational performance analysis
+- Customer segment insights
+- Shipping-related analysis
+- Sales and return-related insights
+
 ![Nike Operations & Customer Insights](screenshots/dashboard-page3.png)
-This page helps explore customer segments, returns, shipping performance, and other operational patterns represented in the dashboard.
 
----
-##  Key Findings
+## Interactive Features
 
-The dashboard provides several useful observations.
+The dashboard includes interactive slicers that allow users to explore the data dynamically.
 
-Based on the Page 1 screenshot with the selected **Asia Pacific & Latin America** region and **Wholesale** sales channel filters:
+Available filters include:
 
-- Total revenue displayed was approximately **$17.31K**.
-- Total profit displayed was approximately **$5.93K**.
-- The displayed profit margin was **34.27%**.
-- Footwear was the highest-revenue main category, contributing approximately **$12.0K**.
-- The displayed return rate was **10.87%**, with average shipping time of **4.2 days**.
-
-These values represent the selected dashboard filter context and should not be interpreted as overall dataset totals.
-
-The other dashboard pages provide additional opportunities to examine country-wise performance, product lines, customer segments, returns, and operational trends.
-
-##  Business Recommendations
-
-Based on the metrics and analysis available in the dashboard, the following areas could be considered:
-
-1. **Improve Sales Performance:** Monitor regional and sales-channel performance to identify areas with opportunities for growth.
-2. **Focus on Profitability:** Track profit margins across products and business categories.
-3. **Review Product Returns:** Examine return patterns across product categories to identify potential areas for improvement.
-4. **Improve Shipping Efficiency:** Monitor shipping duration and identify opportunities to improve delivery operations.
-5. **Understand Customer Segments:** Use customer segment analysis to better understand differences in purchasing patterns.
-
-##  Interactive Features
-
-The dashboard includes interactive slicers that allow users to explore the data based on:
-
-- Order Date
 - Region
 - Sales Channel
+- Order Date
 - Price Tier
 - Customer Segment
 
-The charts and KPI cards respond to the selected filters, making it easier to compare different business areas.
+Selecting different filters updates the relevant dashboard visuals and KPI values.
 
-##  Project Structure
+## Key Findings
+
+The following findings should be completed using the actual dashboard results:
+
+1. **Revenue Performance:** [Mention the highest-performing product category or product line.]
+2. **Regional Performance:** [Mention the region or country with the strongest sales performance.]
+3. **Profitability:** [Mention an important observation about profit or profit margin.]
+4. **Customer Insights:** [Mention an observation about customer segments or sales channels.]
+5. **Returns and Operations:** [Mention an observation about product returns or shipping performance.]
+
+## Business Recommendations
+
+Based on the insights identified through the dashboard, the following recommendations can be considered:
+
+1. Focus on high-performing product categories and product lines to support revenue growth.
+2. Review regional sales performance to identify opportunities for improving business performance.
+3. Monitor product returns and shipping performance to identify areas for operational improvement.
+
+## Project Structure
 
 ```text
-
 nike-sales-performance-dashboard/
 │
 ├── README.md
 │
 ├── data/
 │   ├── README.md
-│   └── Your_Original_Dataset.xlsx
+│   └── Original_Dataset.xlsx
 │
 ├── dashboard/
-│   ├── Nike.pbix
-│   └── Nike_Sales_Dashboard.pdf
+│   └── Nike.pbix
 │
 └── screenshots/
     ├── README.md
     ├── dashboard.png
     ├── dashboard-page2.png
-    └── dashboard-page3.png
-
+    ├── dashboard-page3.png
+    └── dashboard.pdf
 ```
 
-##  How to Use
+*Note: Replace `Original_Dataset.xlsx` with the exact filename of the Excel dataset uploaded to the repository.*
 
-1. Clone or download this GitHub repository.
-2. Locate and download the Nike.pbix file from the repository.
-3. Open the `.pbix` file using Microsoft Power BI Desktop.
-4. Navigate through the three dashboard pages.
-5. Use the available slicers to filter the data.
-6. Explore the KPI cards, charts, and business insights.
+## How to Use
 
-##  Limitations
+1. Open this GitHub repository.
+2. Navigate to the `dashboard` folder.
+3. Download the `Nike.pbix` file.
+4. Open the file using Microsoft Power BI Desktop.
+5. Interact with the dashboard using the available slicers and visualisations.
 
-- The analysis is based on the dataset included in this project.
-- The dashboard does not represent live Nike sales information.
-- The accuracy of the insights depends on the information available in the source dataset.
-- The analysis is limited to the available fields and reporting period.
+A PDF version of the dashboard is available in the `screenshots` folder for viewing.
+
+## Limitations
+
+- The analysis is based on the dataset available for this project.
+- Dashboard results depend on the quality and completeness of the source data.
+- The insights represent the data analysed and should not automatically be treated as predictions of future sales.
+- The dashboard is designed for descriptive business analysis.
 
 ## Conclusion
 
-This project gave me an opportunity to apply Power BI, Power Query, DAX, and data visualisation concepts to a sales analytics scenario.
+The Nike Sales Performance & Business Analytics Dashboard demonstrates how business intelligence tools can transform sales data into meaningful insights.
 
-By organising the information into three interactive dashboard pages, I was able to explore different aspects of sales performance, profitability, customer insights, and business operations.
+By combining data preparation, DAX calculations and interactive Power BI visualisations, this project provides an organised view of sales performance, profitability, customer trends and operational efficiency.
 
-The project demonstrates how data can be transformed into meaningful visual insights that support better business understanding and decision-making.
-
----
-
-**Project Name:** Nike Sales Performance & Business Analytics Dashboard
-
-**Technology:** Microsoft Power BI
-
-**Domain:** Data Analytics | Business Intelligence
+**Project developed using Microsoft Power BI.**
