@@ -39,9 +39,9 @@ The project uses the original Nike sales dataset for business performance analys
 
 ### Dataset Statistics
 
-- **Total records:** To be confirmed from the original dataset.
-- **Total columns:** To be confirmed from the original dataset.
-- **Date range:** To be confirmed from the Order Date column.
+- **Total records:** 1,500
+- **Total columns:** 19.
+- **Date range:** 2023–2025.
 
 The original dataset is included in the `data` folder.
 
