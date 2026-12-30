@@ -151,6 +151,7 @@ Main components:
 - Revenue by Region
 - Revenue by Main Category
 - Revenue by Year and Month
+- ![Nike Sales Performance](screenshots/dashboard.png)
 
 ### Page 2 – Nike Business Insights
 
@@ -162,11 +163,12 @@ Main components:
 - Region-wise Revenue and Profit Summary
 - Returns by Main Category
 - Profit by Main Category
+- ![Nike Business Insights](screenshots/dashboard-page2.png)
 
 ### Page 3 – Nike Operations & Customer Insights
 
 Provides a closer look at customer-related and operational performance.
-
+![Nike Operations & Customer Insights](screenshots/dashboard-page3.png)
 This page helps explore customer segments, returns, shipping performance, and other operational patterns represented in the dashboard.
 
 ---
