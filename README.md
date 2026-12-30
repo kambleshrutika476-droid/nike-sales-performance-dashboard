@@ -36,9 +36,9 @@ The project uses the original Nike sales dataset provided for the analysis.
 - **Key attributes:** Order ID, Order Date, Region, Country, Product, Product Line, Main Category, Sales Channel, Customer Segment, Units Sold, Revenue, Profit, Returns and Shipping Days.
 
 **Dataset statistics:**
-- Total records: [Enter number of rows]
-- Total columns: [Enter number of columns]
-- Date range: [Enter start date – end date]
+- Total records: [1,500]
+- Total columns: [19]
+- Date range: [2023–2025]
 
 The original dataset is included in the `data` folder.
 
